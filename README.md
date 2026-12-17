@@ -74,7 +74,7 @@ Low-rated hospitals are defined as hospitals receiving one or two stars.
 
 Provides a comprehensive overview of hospital distribution, quality ratings, ownership, hospital types, and emergency service availability.
 
-![Executive Overview](screenshots/01_Executive_Overview.png)
+![Executive Overview](screenshots/screenshots/screenshots/screenshots/01_Executive_Overview.png)
 
 ### 2. Hospital Quality Analysis
 
